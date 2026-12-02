@@ -1,0 +1,959 @@
+{
+  "version": 1,
+  "metadata": {
+    "source": "auto",
+    "provider": null,
+    "organization": null,
+    "repositoryId": null,
+    "repositoryName": null,
+    "createdAt": "2026-11-15T19:10:25.367Z",
+    "updatedAt": "2026-11-15T19:10:59.562Z",
+    "languages": [
+      "JSON",
+      "Markdown",
+      "Swift"
+    ]
+  },
+  "tools": [
+    {
+      "toolId": "jackson",
+      "patterns": [
+        {
+          "patternId": "jackson_duplicate-keys"
+        },
+        {
+          "patternId": "jackson_parse-error"
+        }
+      ]
+    },
+    {
+      "toolId": "markdownlint",
+      "patterns": [
+        {
+          "patternId": "markdownlint_MD001"
+        },
+        {
+          "patternId": "markdownlint_MD003"
+        },
+        {
+          "patternId": "markdownlint_MD004"
+        },
+        {
+          "patternId": "markdownlint_MD005"
+        },
+        {
+          "patternId": "markdownlint_MD007"
+        },
+        {
+          "patternId": "markdownlint_MD010"
+        },
+        {
+          "patternId": "markdownlint_MD011"
+        },
+        {
+          "patternId": "markdownlint_MD012"
+        },
+        {
+          "patternId": "markdownlint_MD014"
+        },
+        {
+          "patternId": "markdownlint_MD018"
+        },
+        {
+          "patternId": "markdownlint_MD019"
+        },
+        {
+          "patternId": "markdownlint_MD020"
+        },
+        {
+          "patternId": "markdownlint_MD021"
+        },
+        {
+          "patternId": "markdownlint_MD022"
+        },
+        {
+          "patternId": "markdownlint_MD023"
+        },
+        {
+          "patternId": "markdownlint_MD024"
+        },
+        {
+          "patternId": "markdownlint_MD025"
+        },
+        {
+          "patternId": "markdownlint_MD026"
+        },
+        {
+          "patternId": "markdownlint_MD027"
+        },
+        {
+          "patternId": "markdownlint_MD028"
+        },
+        {
+          "patternId": "markdownlint_MD029"
+        },
+        {
+          "patternId": "markdownlint_MD030"
+        },
+        {
+          "patternId": "markdownlint_MD032"
+        },
+        {
+          "patternId": "markdownlint_MD033"
+        },
+        {
+          "patternId": "markdownlint_MD034"
+        },
+        {
+          "patternId": "markdownlint_MD035"
+        },
+        {
+          "patternId": "markdownlint_MD036"
+        },
+        {
+          "patternId": "markdownlint_MD037"
+        },
+        {
+          "patternId": "markdownlint_MD038"
+        },
+        {
+          "patternId": "markdownlint_MD039"
+        },
+        {
+          "patternId": "markdownlint_MD042"
+        },
+        {
+          "patternId": "markdownlint_MD044"
+        },
+        {
+          "patternId": "markdownlint_MD045"
+        },
+        {
+          "patternId": "markdownlint_MD046"
+        },
+        {
+          "patternId": "markdownlint_MD048"
+        },
+        {
+          "patternId": "markdownlint_MD049"
+        },
+        {
+          "patternId": "markdownlint_MD050"
+        },
+        {
+          "patternId": "markdownlint_MD051"
+        },
+        {
+          "patternId": "markdownlint_MD052"
+        },
+        {
+          "patternId": "markdownlint_MD053"
+        },
+        {
+          "patternId": "markdownlint_MD054"
+        },
+        {
+          "patternId": "markdownlint_MD055"
+        },
+        {
+          "patternId": "markdownlint_MD056"
+        }
+      ]
+    },
+    {
+      "toolId": "Trivy",
+      "patterns": [
+        {
+          "patternId": "Trivy_malicious_packages"
+        },
+        {
+          "patternId": "Trivy_secret"
+        },
+        {
+          "patternId": "Trivy_vulnerability_critical"
+        },
+        {
+          "patternId": "Trivy_vulnerability_high"
+        },
+        {
+          "patternId": "Trivy_vulnerability_medium"
+        },
+        {
+          "patternId": "Trivy_vulnerability_minor"
+        }
+      ]
+    },
+    {
+      "toolId": "Semgrep",
+      "patterns": [
+        {
+          "patternId": "Semgrep_generic.secrets.security.detected-onfido-live-api-token.detected-onfido-live-api-token"
+        },
+        {
+          "patternId": "Semgrep_generic.secrets.security.detected-stripe-restricted-api-key.detected-stripe-restricted-api-key"
+        },
+        {
+          "patternId": "Semgrep_generic.secrets.security.detected-username-and-password-in-uri.detected-username-and-password-in-uri"
+        },
+        {
+          "patternId": "Semgrep_generic.secrets.security.google-maps-apikeyleak.google-maps-apikeyleak"
+        },
+        {
+          "patternId": "Semgrep_json.aws.security.public-s3-bucket.public-s3-bucket"
+        },
+        {
+          "patternId": "Semgrep_json.aws.security.public-s3-policy-statement.public-s3-policy-statement"
+        },
+        {
+          "patternId": "Semgrep_json.aws.security.wildcard-assume-role.wildcard-assume-role"
+        },
+        {
+          "patternId": "Semgrep_swift.lang.storage.sensitive-storage-userdefaults.swift-user-defaults"
+        },
+        {
+          "patternId": "Semgrep_swift.webview.webview-js-window.swift-webview-config-allows-js-open-windows"
+        }
+      ]
+    },
+    {
+      "toolId": "spectral",
+      "patterns": [
+        {
+          "patternId": "spectral_asyncapi-3-channel-no-empty-parameter"
+        },
+        {
+          "patternId": "spectral_asyncapi-3-channel-no-query-nor-fragment"
+        },
+        {
+          "patternId": "spectral_asyncapi-3-channel-no-trailing-slash"
+        },
+        {
+          "patternId": "spectral_asyncapi-3-document-resolved"
+        },
+        {
+          "patternId": "spectral_asyncapi-3-document-unresolved"
+        },
+        {
+          "patternId": "spectral_asyncapi-3-headers-schema-type-object"
+        },
+        {
+          "patternId": "spectral_asyncapi-3-operation-description"
+        },
+        {
+          "patternId": "spectral_asyncapi-3-operation-security"
+        },
+        {
+          "patternId": "spectral_asyncapi-3-payload-unsupported-schemaFormat"
+        },
+        {
+          "patternId": "spectral_asyncapi-3-server-no-empty-variable"
+        },
+        {
+          "patternId": "spectral_asyncapi-channel-no-empty-parameter"
+        },
+        {
+          "patternId": "spectral_asyncapi-channel-no-query-nor-fragment"
+        },
+        {
+          "patternId": "spectral_asyncapi-channel-no-trailing-slash"
+        },
+        {
+          "patternId": "spectral_asyncapi-channel-parameters"
+        },
+        {
+          "patternId": "spectral_asyncapi-headers-schema-type-object"
+        },
+        {
+          "patternId": "spectral_asyncapi-latest-version"
+        },
+        {
+          "patternId": "spectral_asyncapi-operation-description"
+        },
+        {
+          "patternId": "spectral_asyncapi-operation-operationId"
+        },
+        {
+          "patternId": "spectral_asyncapi-operation-security"
+        },
+        {
+          "patternId": "spectral_asyncapi-payload"
+        },
+        {
+          "patternId": "spectral_asyncapi-payload-unsupported-schemaFormat"
+        },
+        {
+          "patternId": "spectral_asyncapi-schema"
+        },
+        {
+          "patternId": "spectral_asyncapi-schema-default"
+        },
+        {
+          "patternId": "spectral_asyncapi-schema-examples"
+        },
+        {
+          "patternId": "spectral_asyncapi-server-no-empty-variable"
+        },
+        {
+          "patternId": "spectral_asyncapi-servers"
+        },
+        {
+          "patternId": "spectral_asyncapi-server-security"
+        },
+        {
+          "patternId": "spectral_asyncapi-server-variables"
+        },
+        {
+          "patternId": "spectral_asyncapi-unused-components-schema"
+        },
+        {
+          "patternId": "spectral_asyncapi-unused-components-server"
+        },
+        {
+          "patternId": "spectral_no-eval-in-markdown"
+        },
+        {
+          "patternId": "spectral_no-script-tags-in-markdown"
+        },
+        {
+          "patternId": "spectral_oas2-anyOf"
+        },
+        {
+          "patternId": "spectral_oas2-api-host"
+        },
+        {
+          "patternId": "spectral_oas2-api-schemes"
+        },
+        {
+          "patternId": "spectral_oas2-discriminator"
+        },
+        {
+          "patternId": "spectral_oas2-host-trailing-slash"
+        },
+        {
+          "patternId": "spectral_oas2-oneOf"
+        },
+        {
+          "patternId": "spectral_oas2-operation-formData-consume-check"
+        },
+        {
+          "patternId": "spectral_oas2-operation-security-defined"
+        },
+        {
+          "patternId": "spectral_oas2-schema"
+        },
+        {
+          "patternId": "spectral_oas2-unused-definition"
+        },
+        {
+          "patternId": "spectral_oas2-valid-media-example"
+        },
+        {
+          "patternId": "spectral_oas2-valid-schema-example"
+        },
+        {
+          "patternId": "spectral_oas3-api-servers"
+        },
+        {
+          "patternId": "spectral_oas3-callbacks-in-callbacks"
+        },
+        {
+          "patternId": "spectral_oas3-operation-security-defined"
+        },
+        {
+          "patternId": "spectral_oas3-schema"
+        },
+        {
+          "patternId": "spectral_oas3-unused-component"
+        },
+        {
+          "patternId": "spectral_operation-description"
+        },
+        {
+          "patternId": "spectral_operation-operationId"
+        },
+        {
+          "patternId": "spectral_operation-parameters"
+        },
+        {
+          "patternId": "spectral_operation-success-response"
+        },
+        {
+          "patternId": "spectral_operation-tag-defined"
+        },
+        {
+          "patternId": "spectral_operation-tags"
+        },
+        {
+          "patternId": "spectral_path-declarations-must-exist"
+        },
+        {
+          "patternId": "spectral_path-keys-no-trailing-slash"
+        },
+        {
+          "patternId": "spectral_path-not-include-query"
+        },
+        {
+          "patternId": "spectral_path-params"
+        }
+      ]
+    },
+    {
+      "toolId": "Checkov",
+      "patterns": [
+        {
+          "patternId": "Checkov_CKV_BITBUCKET_1"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_1"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_10"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_11"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_12"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_13"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_14"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_15"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_16"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_17"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_18"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_19"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_2"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_20"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_21"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_22"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_23"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_26"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_27"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_28"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_3"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_4"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_5"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_6"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_7"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_8"
+        },
+        {
+          "patternId": "Checkov_CKV_GITHUB_9"
+        },
+        {
+          "patternId": "Checkov_CKV_GITLAB_1"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_1"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_10"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_11"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_12"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_13"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_14"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_15"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_16"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_17"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_18"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_19"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_2"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_20"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_21"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_3"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_4"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_5"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_6"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_7"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_8"
+        },
+        {
+          "patternId": "Checkov_CKV_OPENAPI_9"
+        },
+        {
+          "patternId": "Checkov_CKV_SECRET_1"
+        },
+        {
+          "patternId": "Checkov_CKV_SECRET_11"
+        },
+        {
+          "patternId": "Checkov_CKV_SECRET_12"
+        },
+        {
+          "patternId": "Checkov_CKV_SECRET_13"
+        },
+        {
+          "patternId": "Checkov_CKV_SECRET_14"
+        },
+        {
+          "patternId": "Checkov_CKV_SECRET_15"
+        },
+        {
+          "patternId": "Checkov_CKV_SECRET_16"
+        },
+        {
+          "patternId": "Checkov_CKV_SECRET_17"
+        },
+        {
+          "patternId": "Checkov_CKV_SECRET_18"
+        },
+        {
+          "patternId": "Checkov_CKV_SECRET_19"
+        },
+        {
+          "patternId": "Checkov_CKV_SECRET_2"
+        },
+        {
+          "patternId": "Checkov_CKV_SECRET_3"
+        },
+        {
+          "patternId": "Checkov_CKV_SECRET_4"
+        },
+        {
+          "patternId": "Checkov_CKV_SECRET_5"
+        },
+        {
+          "patternId": "Checkov_CKV_SECRET_6"
+        },
+        {
+          "patternId": "Checkov_CKV_SECRET_7"
+        },
+        {
+          "patternId": "Checkov_CKV_SECRET_8"
+        },
+        {
+          "patternId": "Checkov_CKV_SECRET_9"
+        }
+      ]
+    },
+    {
+      "toolId": "Lizard",
+      "patterns": [
+        {
+          "patternId": "Lizard_file-nloc-medium"
+        },
+        {
+          "patternId": "Lizard_nloc-medium"
+        },
+        {
+          "patternId": "Lizard_parameter-count-medium"
+        },
+        {
+          "patternId": "Lizard_nloc-critical"
+        },
+        {
+          "patternId": "Lizard_ccn-critical"
+        },
+        {
+          "patternId": "Lizard_ccn-medium"
+        },
+        {
+          "patternId": "Lizard_parameter-count-critical"
+        },
+        {
+          "patternId": "Lizard_file-nloc-critical"
+        }
+      ],
+      "exclude": [
+        "*Tests.swift"
+      ]
+    },
+    {
+      "toolId": "SwiftLint",
+      "patterns": [
+        {
+          "patternId": "SwiftLint_attribute_name_spacing"
+        },
+        {
+          "patternId": "SwiftLint_balanced_xctest_lifecycle"
+        },
+        {
+          "patternId": "SwiftLint_blanket_disable_command"
+        },
+        {
+          "patternId": "SwiftLint_block_based_kvo"
+        },
+        {
+          "patternId": "SwiftLint_class_delegate_protocol"
+        },
+        {
+          "patternId": "SwiftLint_closing_brace"
+        },
+        {
+          "patternId": "SwiftLint_closure_parameter_position"
+        },
+        {
+          "patternId": "SwiftLint_colon"
+        },
+        {
+          "patternId": "SwiftLint_comma"
+        },
+        {
+          "patternId": "SwiftLint_comment_spacing"
+        },
+        {
+          "patternId": "SwiftLint_compiler_protocol_init"
+        },
+        {
+          "patternId": "SwiftLint_computed_accessors_order"
+        },
+        {
+          "patternId": "SwiftLint_control_statement"
+        },
+        {
+          "patternId": "SwiftLint_cyclomatic_complexity"
+        },
+        {
+          "patternId": "SwiftLint_deployment_target"
+        },
+        {
+          "patternId": "SwiftLint_discouraged_direct_init"
+        },
+        {
+          "patternId": "SwiftLint_duplicate_conditions"
+        },
+        {
+          "patternId": "SwiftLint_duplicated_key_in_dictionary_literal"
+        },
+        {
+          "patternId": "SwiftLint_duplicate_enum_cases"
+        },
+        {
+          "patternId": "SwiftLint_duplicate_imports"
+        },
+        {
+          "patternId": "SwiftLint_dynamic_inline"
+        },
+        {
+          "patternId": "SwiftLint_empty_enum_arguments"
+        },
+        {
+          "patternId": "SwiftLint_empty_parameters"
+        },
+        {
+          "patternId": "SwiftLint_empty_parentheses_with_trailing_closure"
+        },
+        {
+          "patternId": "SwiftLint_empty_xctest_method"
+        },
+        {
+          "patternId": "SwiftLint_file_length"
+        },
+        {
+          "patternId": "SwiftLint_final_test_case"
+        },
+        {
+          "patternId": "SwiftLint_force_cast"
+        },
+        {
+          "patternId": "SwiftLint_force_try"
+        },
+        {
+          "patternId": "SwiftLint_for_where"
+        },
+        {
+          "patternId": "SwiftLint_function_body_length"
+        },
+        {
+          "patternId": "SwiftLint_function_name_whitespace"
+        },
+        {
+          "patternId": "SwiftLint_function_parameter_count"
+        },
+        {
+          "patternId": "SwiftLint_generic_type_name"
+        },
+        {
+          "patternId": "SwiftLint_identifier_name"
+        },
+        {
+          "patternId": "SwiftLint_implicit_getter"
+        },
+        {
+          "patternId": "SwiftLint_implicit_optional_initialization"
+        },
+        {
+          "patternId": "SwiftLint_inclusive_language"
+        },
+        {
+          "patternId": "SwiftLint_invalid_swiftlint_command"
+        },
+        {
+          "patternId": "SwiftLint_is_disjoint"
+        },
+        {
+          "patternId": "SwiftLint_large_tuple"
+        },
+        {
+          "patternId": "SwiftLint_leading_whitespace"
+        },
+        {
+          "patternId": "SwiftLint_legacy_cggeometry_functions"
+        },
+        {
+          "patternId": "SwiftLint_legacy_constant"
+        },
+        {
+          "patternId": "SwiftLint_legacy_constructor"
+        },
+        {
+          "patternId": "SwiftLint_legacy_hashing"
+        },
+        {
+          "patternId": "SwiftLint_legacy_nsgeometry_functions"
+        },
+        {
+          "patternId": "SwiftLint_legacy_random"
+        },
+        {
+          "patternId": "SwiftLint_line_length"
+        },
+        {
+          "patternId": "SwiftLint_mark"
+        },
+        {
+          "patternId": "SwiftLint_multiple_closures_with_trailing_closure"
+        },
+        {
+          "patternId": "SwiftLint_nesting"
+        },
+        {
+          "patternId": "SwiftLint_no_fallthrough_only"
+        },
+        {
+          "patternId": "SwiftLint_non_optional_string_data_conversion"
+        },
+        {
+          "patternId": "SwiftLint_no_space_in_method_call"
+        },
+        {
+          "patternId": "SwiftLint_notification_center_detachment"
+        },
+        {
+          "patternId": "SwiftLint_ns_number_init_as_function_reference"
+        },
+        {
+          "patternId": "SwiftLint_nsobject_prefer_isequal"
+        },
+        {
+          "patternId": "SwiftLint_opening_brace"
+        },
+        {
+          "patternId": "SwiftLint_optional_data_string_conversion"
+        },
+        {
+          "patternId": "SwiftLint_orphaned_doc_comment"
+        },
+        {
+          "patternId": "SwiftLint_prefer_type_checking"
+        },
+        {
+          "patternId": "SwiftLint_private_over_fileprivate"
+        },
+        {
+          "patternId": "SwiftLint_private_unit_test"
+        },
+        {
+          "patternId": "SwiftLint_protocol_property_accessors_order"
+        },
+        {
+          "patternId": "SwiftLint_reduce_boolean"
+        },
+        {
+          "patternId": "SwiftLint_redundant_discardable_let"
+        },
+        {
+          "patternId": "SwiftLint_redundant_objc_attribute"
+        },
+        {
+          "patternId": "SwiftLint_redundant_sendable"
+        },
+        {
+          "patternId": "SwiftLint_redundant_set_access_control"
+        },
+        {
+          "patternId": "SwiftLint_redundant_string_enum_value"
+        },
+        {
+          "patternId": "SwiftLint_redundant_void_return"
+        },
+        {
+          "patternId": "SwiftLint_return_arrow_whitespace"
+        },
+        {
+          "patternId": "SwiftLint_self_in_property_initialization"
+        },
+        {
+          "patternId": "SwiftLint_shorthand_operator"
+        },
+        {
+          "patternId": "SwiftLint_single_test_class"
+        },
+        {
+          "patternId": "SwiftLint_statement_position"
+        },
+        {
+          "patternId": "SwiftLint_static_over_final_class"
+        },
+        {
+          "patternId": "SwiftLint_superfluous_disable_command"
+        },
+        {
+          "patternId": "SwiftLint_switch_case_alignment"
+        },
+        {
+          "patternId": "SwiftLint_syntactic_sugar"
+        },
+        {
+          "patternId": "SwiftLint_test_case_accessibility"
+        },
+        {
+          "patternId": "SwiftLint_todo"
+        },
+        {
+          "patternId": "SwiftLint_trailing_comma"
+        },
+        {
+          "patternId": "SwiftLint_trailing_newline"
+        },
+        {
+          "patternId": "SwiftLint_trailing_semicolon"
+        },
+        {
+          "patternId": "SwiftLint_trailing_whitespace"
+        },
+        {
+          "patternId": "SwiftLint_type_body_length"
+        },
+        {
+          "patternId": "SwiftLint_type_name"
+        },
+        {
+          "patternId": "SwiftLint_unavailable_condition"
+        },
+        {
+          "patternId": "SwiftLint_unneeded_break_in_switch"
+        },
+        {
+          "patternId": "SwiftLint_unneeded_override"
+        },
+        {
+          "patternId": "SwiftLint_unneeded_synthesized_initializer"
+        },
+        {
+          "patternId": "SwiftLint_unused_closure_parameter"
+        },
+        {
+          "patternId": "SwiftLint_unused_control_flow_label"
+        },
+        {
+          "patternId": "SwiftLint_unused_enumerated"
+        },
+        {
+          "patternId": "SwiftLint_unused_optional_binding"
+        },
+        {
+          "patternId": "SwiftLint_unused_setter_value"
+        },
+        {
+          "patternId": "SwiftLint_valid_ibinspectable"
+        },
+        {
+          "patternId": "SwiftLint_vertical_parameter_alignment"
+        },
+        {
+          "patternId": "SwiftLint_vertical_whitespace"
+        },
+        {
+          "patternId": "SwiftLint_void_function_in_ternary"
+        },
+        {
+          "patternId": "SwiftLint_void_return"
+        },
+        {
+          "patternId": "SwiftLint_xctfail_message"
+        },
+        {
+          "patternId": "SwiftLint_xct_specific_matcher"
+        }
+      ]
+    }
+  ]
+}

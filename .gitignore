@@ -1,0 +1,16 @@
+
+
+#Ignore cursor AI rules
+.cursor/rules/codacy.mdc
+
+# QA reports from /qa-test (local only)
+qa-reports/
+
+# Xcode per-user state
+xcuserdata/
+
+# macOS
+.DS_Store
+
+# Claude Code local settings
+.claude/settings.local.json
